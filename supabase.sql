@@ -9,7 +9,7 @@ create table notes (
 alter table notes enable row level security;
 -- 로그인 없는 학습용: 누구나 읽고 쓸 수 있음
 create policy "public all" on notes for all to anon using (true) with check (true);
-
+grant select, insert, update, delete on table public.notes to anon;
 insert into notes (title, category, status, content) values
 ('AI에게 요구사항 명확하게 전달하기','AI 활용','설명 가능','목표, 조건, 예시를 함께 말한다.'),
 ('HTML 태그 구조','웹 기초','복습 필요','시맨틱 태그를 다시 보기.'),
