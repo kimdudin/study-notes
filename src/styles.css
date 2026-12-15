@@ -1,0 +1,68 @@
+:root{
+  --ink:#111;--muted:#7a7a85;--line:#e6e6ec;--black:#111;
+  --lav:#eceefe;--pink:#fde8ee;--sky:#e4f1f6;--mint:#e6f5ec;
+  --danger:#e5484d;
+}
+*{box-sizing:border-box}
+body{margin:0;padding-bottom:40px;color:var(--ink);
+  font-family:'IBM Plex Sans KR','Apple SD Gothic Neo',sans-serif;line-height:1.6;
+  background:#fff radial-gradient(#dcdce4 1px,transparent 1.2px) 0 0/22px 22px}
+
+/* 상단 알약 메뉴 */
+header{position:sticky;top:12px;z-index:10;display:flex;gap:6px;width:max-content;
+  max-width:calc(100% - 24px);margin:12px auto 0;padding:6px;background:#fff;
+  border:1px solid var(--line);border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.06)}
+header a{padding:8px 18px;border-radius:999px;color:var(--ink);
+  text-decoration:none;font-weight:700;font-size:.92rem;transition:.15s}
+header a:hover{background:#f3f3f7}
+header a.active{background:var(--black);color:#fff}
+
+main{max-width:620px;margin:0 auto;padding:28px 18px}
+h1{margin:8px 0 24px;font-size:2.1rem;font-weight:700;line-height:1.25;letter-spacing:-.03em}
+a{color:var(--ink);font-weight:700}
+article>a{display:inline-block;margin-right:10px;padding:12px 22px;
+  border:1.5px solid var(--black);border-radius:999px;text-decoration:none}
+
+/* 홈 통계 카드 */
+ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+li{padding:22px 20px;border-radius:26px;font-weight:700;background:var(--lav)}
+li:nth-child(4n+2){background:var(--pink)}
+li:nth-child(4n+3){background:var(--sky)}
+li:nth-child(4n){background:var(--mint)}
+
+/* 노트 카드: 파스텔 색이 돌아가며 적용 */
+.card{display:grid;gap:10px;margin-bottom:14px;padding:24px 22px;border-radius:28px;
+  background:var(--lav);color:inherit;text-decoration:none;transition:.2s}
+.card:nth-of-type(4n+2){background:var(--pink)}
+.card:nth-of-type(4n+3){background:var(--sky)}
+.card:nth-of-type(4n){background:var(--mint)}
+.card:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(0,0,0,.08)}
+.card strong{font-size:1.25rem;line-height:1.35;letter-spacing:-.02em}
+.card small{color:#555}
+mark{display:inline-block;padding:3px 12px;border-radius:999px;
+  background:var(--black);color:#fff;font-size:.8em;font-weight:700}
+
+/* 폼 */
+form{display:grid;gap:16px;padding:24px 20px;background:var(--lav);border-radius:28px}
+.field{display:grid;gap:8px;font-weight:700;font-size:.9rem}
+input,select,textarea{width:100%;font:inherit;font-weight:400;padding:13px 18px;
+  border:1.5px solid transparent;border-radius:18px;background:#fff;color:var(--ink)}
+select{border-radius:999px}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--black)}
+small{color:var(--muted)}
+
+/* 버튼 */
+.btn{font:inherit;font-weight:700;padding:14px 28px;border:0;border-radius:999px;
+  background:var(--black);color:#fff;cursor:pointer;transition:.15s}
+.btn:hover:not(:disabled){transform:translateY(-1px);box-shadow:0 8px 18px rgba(0,0,0,.2)}
+.btn.danger{background:#fff;color:var(--danger);border:1.5px solid var(--danger)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+
+/* 상태 */
+.error{color:var(--danger);font-weight:400;font-size:.88rem}
+.state{padding:48px 20px;text-align:center;color:var(--muted)}
+.state.error{margin-bottom:12px;padding:18px;background:var(--pink);
+  border-radius:22px;color:var(--danger)}
+.notice{margin:0 0 18px;padding:14px 22px;background:var(--black);color:#fff;
+  border-radius:999px;font-weight:700;text-align:center}
+.content{padding:22px;background:var(--sky);border-radius:28px;white-space:pre-wrap}
