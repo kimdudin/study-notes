@@ -2,7 +2,7 @@
 
 AI와 대화하며 공부한 내용을 기록하는 React SPA입니다. 분야와 진행 상태를 정해 노트를 등록·조회·수정·삭제할 수 있습니다.
 
-- 배포 URL:  (Vercel 주소)
+- 배포 URL: [Vercel 주소] https://study-notes-umber.vercel.app/
 - GitHub: https://github.com/kimdudin/study-notes
 
 ## 기술 스택
