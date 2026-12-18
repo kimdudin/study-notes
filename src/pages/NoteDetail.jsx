@@ -60,7 +60,7 @@ export default function NoteDetail() {
         </span>
       </div>
 
-      <header className="detail-heading">
+           <div className="detail-heading">
         <span className="detail-category">
           {note.category}
         </span>
@@ -73,7 +73,7 @@ export default function NoteDetail() {
             {new Date(note.created_at).toLocaleDateString('ko-KR')}
           </span>
         </div>
-      </header>
+      </div>
 
       <div className="detail-divider" />
 
