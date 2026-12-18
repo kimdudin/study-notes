@@ -38,9 +38,13 @@ export default function Layout() {
           ? <a href="#logout" onClick={logout}>로그아웃</a>
           : <NavLink to="/login">로그인</NavLink>}
 
-        <button type="button" onClick={toggleTheme}>
-          {theme === 'light' ? '🌙 다크 모드' : '☀️ 라이트 모드'}
-        </button>
+        <button
+  type="button"
+  className="theme-toggle"
+  onClick={toggleTheme}
+>
+  {theme === 'light' ? 'DARK' : 'LIGHT'}
+</button>
       </header>
 
       <main>
