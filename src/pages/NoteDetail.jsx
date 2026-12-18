@@ -60,7 +60,7 @@ export default function NoteDetail() {
         </span>
       </div>
 
-           <div className="detail-heading">
+          <div className="detail-heading">
         <span className="detail-category">
           {note.category}
         </span>
