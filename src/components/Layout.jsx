@@ -29,22 +29,24 @@ export default function Layout() {
 
   return (
     <div className="app-layout">
-      <header>
-        <NavLink to="/" end>홈</NavLink>
-        <NavLink to="/notes" end>노트 목록</NavLink>
-        <NavLink to="/notes/new">새 노트</NavLink>
+      <header className="site-header">
+        <nav className="site-nav">
+          <NavLink to="/" end>홈</NavLink>
+          <NavLink to="/notes" end>노트 목록</NavLink>
+          <NavLink to="/notes/new">새 노트</NavLink>
 
-        {user
-          ? <a href="#logout" onClick={logout}>로그아웃</a>
-          : <NavLink to="/login">로그인</NavLink>}
+          {user
+            ? <a href="#logout" onClick={logout}>로그아웃</a>
+            : <NavLink to="/login">로그인</NavLink>}
+        </nav>
 
         <button
-  type="button"
-  className="theme-toggle"
-  onClick={toggleTheme}
->
-  {theme === 'light' ? 'DARK' : 'LIGHT'}
-</button>
+          type="button"
+          className="theme-toggle"
+          onClick={toggleTheme}
+        >
+          {theme === 'light' ? 'DARK' : 'LIGHT'}
+        </button>
       </header>
 
       <main>
@@ -56,4 +58,3 @@ export default function Layout() {
     </div>
   )
 }
-
