@@ -1,0 +1,165 @@
+
+.detail-page {
+  width: min(900px, 90%);
+  margin: 0 auto;
+  padding: 60px 0 100px;
+  color: var(--text-color, #fff);
+}
+
+.detail-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 90px;
+}
+
+.detail-back,
+.detail-back-bottom {
+  color: inherit;
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  font-weight: 700;
+  transition: opacity 0.2s;
+}
+
+.detail-back:hover,
+.detail-back-bottom:hover {
+  opacity: 0.55;
+}
+
+.detail-number {
+  font-size: 12px;
+  letter-spacing: 2px;
+  opacity: 0.6;
+}
+
+.detail-heading {
+  margin-bottom: 55px;
+}
+
+.detail-category {
+  display: inline-block;
+  margin-bottom: 22px;
+  padding: 8px 14px;
+  border-radius: 30px;
+  background: #dfff80;
+  color: #111;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.detail-heading h1 {
+  margin: 0 0 25px;
+  font-size: clamp(42px, 8vw, 82px);
+  line-height: 1.1;
+  letter-spacing: -3px;
+  overflow-wrap: anywhere;
+}
+
+.detail-heading h1 span {
+  color: #baff50;
+}
+
+.detail-meta {
+  display: flex;
+  gap: 20px;
+  font-size: 12px;
+  opacity: 0.6;
+}
+
+.detail-divider {
+  width: 100%;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.2;
+  margin-bottom: 45px;
+}
+
+.detail-body {
+  margin-bottom: 80px;
+}
+
+.detail-label {
+  display: block;
+  margin-bottom: 25px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  opacity: 0.55;
+}
+
+.detail-content {
+  font-size: 17px;
+  line-height: 2;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.detail-bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+}
+
+.detail-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.detail-edit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 22px;
+  border: 1px solid currentColor;
+  border-radius: 30px;
+  color: inherit;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.detail-edit:hover {
+  background: #dfff80;
+  border-color: #dfff80;
+  color: #111;
+}
+
+.detail-owner {
+  opacity: 0.6;
+}
+
+.detail-back-bottom {
+  align-self: flex-start;
+  margin-top: 10px;
+}
+
+@media (max-width: 600px) {
+  .detail-page {
+    padding-top: 35px;
+  }
+
+  .detail-top {
+    margin-bottom: 65px;
+  }
+
+  .detail-heading h1 {
+    letter-spacing: -1.5px;
+  }
+
+  .detail-content {
+    font-size: 15px;
+  }
+
+  .detail-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}
