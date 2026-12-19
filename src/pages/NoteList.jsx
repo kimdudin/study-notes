@@ -6,7 +6,6 @@ import { Loading, ErrorState, EmptyState } from '../components/Status'
 import { CATEGORIES, STATUSES } from '../lib/constants'
 import './NoteList.css'
 
-const COLORS = ['#5ff08a', '#dfe3c8', '#ee3a0a']
 
 const pad = (n) => String(n).padStart(3, '0')
 
