@@ -1,171 +1,247 @@
 
+/* =================================
+   ARCHIVE — EDITORIAL NOTE LIST
+================================= */
+
 .notes-page {
+  --list-bg: #f5f4ed;
+  --list-card: #eeede5;
+  --list-card-hover: #e7e5db;
+  --list-ink: #171713;
+  --list-muted: #85847b;
+  --list-line: #dcdad0;
+
   width: 100%;
-  color: var(--ink);
+  color: var(--list-ink);
 }
 
+/* Heading */
+
 .notes-heading {
-  padding: 55px 0 45px;
-  border-bottom: 1px solid var(--line);
+  padding: 76px 0 52px;
+  border-bottom: 1px solid var(--list-line);
 }
 
 .notes-heading > span {
-  font-size: .72rem;
+  font-size: .68rem;
   font-weight: 700;
-  letter-spacing: .12em;
-  color: var(--muted);
+  letter-spacing: .18em;
+  color: var(--list-muted);
 }
 
 .notes-heading h1 {
-  margin: 20px 0 12px;
-  font-size: clamp(3rem, 9vw, 5.5rem);
-  line-height: .95;
-  letter-spacing: -.08em;
-  font-weight: 800;
+  margin: 25px 0 16px;
+  font-size: clamp(3.5rem, 9vw, 7rem);
+  line-height: .9;
+  letter-spacing: -.09em;
+  font-weight: 700;
 }
 
 .notes-heading h1 span {
-  color: #5ff08a;
+  color: var(--list-muted);
 }
 
 .notes-heading p {
-  color: var(--muted);
-  font-size: .95rem;
+  color: var(--list-muted);
+  font-size: .9rem;
 }
+
+/* Filters */
 
 .notes-filters {
   display: grid;
   grid-template-columns: 1fr 1fr auto;
   align-items: end;
-  gap: 14px;
-  padding: 28px 0;
-  border-bottom: 1px solid var(--line);
+  gap: 18px;
+  padding: 30px 0;
+  border-bottom: 1px solid var(--list-line);
 }
 
 .filter-item {
   display: grid;
-  gap: 8px;
+  gap: 10px;
 }
 
 .filter-item > span,
 .notes-total > span {
   font-size: .65rem;
   font-weight: 700;
-  letter-spacing: .12em;
-  color: var(--muted);
+  letter-spacing: .14em;
+  color: var(--list-muted);
+}
+
+.notes-filters select {
+  min-height: 48px;
+  padding: 0 14px;
+  border: 1px solid var(--list-line);
+  border-radius: 0;
+  background: transparent;
+  color: var(--list-ink);
 }
 
 .notes-total {
   display: grid;
   text-align: right;
-  line-height: 1.2;
+  line-height: 1.1;
 }
 
 .notes-total strong {
-  font-size: 2rem;
-  letter-spacing: -.06em;
+  font-size: 2.5rem;
+  letter-spacing: -.07em;
+  font-weight: 700;
 }
+
+/* List heading */
 
 .notes-list-heading {
   display: grid;
-  grid-template-columns: 55px 1fr 75px;
-  gap: 12px;
-  padding: 18px 12px;
-  font-size: .65rem;
+  grid-template-columns: 65px 1fr 90px;
+  gap: 14px;
+  padding: 20px 14px;
+  font-size: .62rem;
   font-weight: 700;
-  letter-spacing: .1em;
-  color: var(--muted);
-  border-bottom: 1px solid var(--line);
+  letter-spacing: .15em;
+  color: var(--list-muted);
+  border-bottom: 1px solid var(--list-line);
 }
 
 .archive-list {
   display: grid;
+  gap: 0;
 }
+
+/* Note rows */
 
 .archive-note {
   display: grid;
-  grid-template-columns: 55px 1fr 75px 24px;
+  grid-template-columns: 65px 1fr 90px 24px;
   align-items: center;
-  gap: 12px;
-  padding: 22px 12px;
-  color: #111;
+  gap: 14px;
+  min-height: 116px;
+  padding: 24px 14px;
+
+  color: var(--list-ink);
   text-decoration: none;
-  background: var(--note-bg);
-  border-bottom: 2px solid var(--page-bg);
-  transition: .25s;
+
+  background: transparent !important;
+  border-bottom: 1px solid var(--list-line);
+
+  transition:
+    background .25s ease,
+    padding .25s ease;
+}
+
+.archive-note:nth-child(even) {
+  background: rgba(0, 0, 0, .018) !important;
 }
 
 .archive-note:hover {
-  padding-left: 22px;
-  filter: brightness(.94);
+  padding-left: 24px;
+  background: var(--list-card-hover) !important;
 }
 
 .note-index {
   font-size: .85rem;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
+  color: var(--list-muted);
 }
 
 .note-info {
   display: grid;
-  gap: 4px;
+  gap: 7px;
   min-width: 0;
 }
 
 .note-category {
-  font-size: .65rem;
+  font-size: .63rem;
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: .08em;
-  opacity: .65;
+  letter-spacing: .13em;
+  color: var(--list-muted);
 }
 
 .note-info strong {
-  font-size: 1.2rem;
+  font-size: clamp(1.05rem, 2vw, 1.35rem);
   line-height: 1.3;
-  letter-spacing: -.04em;
+  letter-spacing: -.045em;
+  font-weight: 700;
   overflow-wrap: anywhere;
 }
 
 .note-info small {
-  font-size: .7rem;
-  color: #555;
+  font-size: .72rem;
+  color: var(--list-muted);
 }
 
 .note-status {
   font-size: .7rem;
-  font-weight: 700;
+  font-weight: 600;
+  color: var(--list-muted);
 }
 
 .note-arrow {
-  font-size: 1.2rem;
-  font-weight: 700;
+  font-size: 1.15rem;
+  transition: transform .2s ease;
 }
+
+.archive-note:hover .note-arrow {
+  transform: translate(3px, -3px);
+}
+
+/* Footer */
 
 .notes-footer {
   display: flex;
   justify-content: space-between;
   gap: 12px;
-  padding: 30px 0;
+  padding: 32px 0;
 }
 
 .notes-footer a {
-  font-size: .7rem;
-  letter-spacing: .06em;
+  font-size: .68rem;
+  letter-spacing: .08em;
   text-decoration: none;
+  color: var(--list-muted);
 }
 
 .notes-footer a:hover {
-  opacity: .55;
+  color: var(--list-ink);
 }
 
-@media (max-width: 500px) {
+/* Dark mode */
+
+:root[data-theme="dark"] .notes-page {
+  --list-bg: #171715;
+  --list-card: #252521;
+  --list-card-hover: #30302a;
+  --list-ink: #eeede5;
+  --list-muted: #96958b;
+  --list-line: #393932;
+}
+
+:root[data-theme="dark"] .archive-note:nth-child(even) {
+  background: rgba(255, 255, 255, .025) !important;
+}
+
+:root[data-theme="dark"] .notes-filters select {
+  background: #20201c;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
   .notes-heading {
-    padding: 35px 0;
+    padding: 48px 0 38px;
+  }
+
+  .notes-heading h1 {
+    font-size: clamp(3.2rem, 14vw, 5rem);
   }
 
   .notes-filters {
     grid-template-columns: 1fr 1fr;
+    gap: 12px;
   }
 
   .notes-total {
@@ -177,12 +253,18 @@
 
   .notes-list-heading {
     grid-template-columns: 38px 1fr 55px;
+    gap: 8px;
   }
 
   .archive-note {
     grid-template-columns: 38px 1fr 55px 16px;
-    gap: 7px;
+    gap: 8px;
+    min-height: 100px;
     padding: 18px 8px;
+  }
+
+  .archive-note:hover {
+    padding-left: 12px;
   }
 
   .note-info strong {
@@ -190,7 +272,7 @@
   }
 
   .note-status {
-    font-size: .62rem;
+    font-size: .6rem;
   }
 
   .notes-footer {
