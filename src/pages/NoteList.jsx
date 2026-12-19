@@ -69,7 +69,7 @@ export default function NoteList() {
         <EmptyState message="조건에 맞는 노트가 없어요" />
       ) : (
         <div className="archive-list">
-          {notes.map((n, i) => (
+          {notes.map((n) => (
             <Link
               key={n.id}
               to={`/notes/${n.id}`}
