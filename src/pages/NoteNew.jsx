@@ -9,5 +9,12 @@ export default function NoteNew() {
     if (!error) navigate(`/notes/${data.id}`, { state: { notice: '등록했어요' } })
     return { error }
   }
-  return <><h1>새 노트</h1><NoteForm submitLabel="등록" onSubmit={create} /></>
+  return (
+    <section className="archive-page note-page">
+      <p className="eyebrow">NEW ARCHIVE / NOTE</p>
+      <h1>새로운 기록을<br />시작하세요.</h1>
+      <p className="page-description">오늘의 생각과 공부를 나만의 아카이브에 기록해 보세요.</p>
+      <NoteForm submitLabel="저장하기 →" onSubmit={create} />
+    </section>
+  )
 }
