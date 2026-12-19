@@ -469,3 +469,63 @@ footer {
     padding-top: 48px;
   }
 }
+
+/* Login — Center Layout */
+
+.login-page {
+  width: min(100% - 40px, 680px);
+  margin: 0 auto;
+  padding: 80px 0 100px;
+  text-align: center;
+}
+
+.login-page .eyebrow {
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.login-page h1 {
+  margin-bottom: 20px;
+  text-align: center;
+  line-height: 1.05;
+}
+
+.login-page .page-description {
+  max-width: 480px;
+  margin: 0 auto 40px;
+  text-align: center;
+}
+
+.login-page .login-form {
+  width: 100%;
+  max-width: 420px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.login-page .login-form button {
+  width: 100%;
+  margin-top: 12px;
+}
+
+.login-page .mode-switch {
+  display: block;
+  width: auto;
+  margin: 24px auto 0;
+  padding: 8px 0;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  font-size: 12px;
+}
+
+.login-page .mode-switch:hover {
+  background: transparent;
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .login-page {
+    padding-top: 48px;
+  }
+}
