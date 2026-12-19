@@ -33,7 +33,7 @@ export default function NoteForm({ initial, submitLabel, onSubmit }) {
   }
 
   return (
-    <form onSubmit={submit}>
+    <form className="archive-form note-form" onSubmit={submit}>
       {failure && <ErrorState message={failure} />}
       <Input label="제목" name="title" value={form.title} onChange={change} error={errors.title} />
       <Select label="분야" name="category" value={form.category} onChange={change} options={CATEGORIES} />
