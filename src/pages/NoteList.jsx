@@ -74,7 +74,6 @@ export default function NoteList() {
               key={n.id}
               to={`/notes/${n.id}`}
               className="archive-note"
-              style={{ '--note-bg': COLORS[i % COLORS.length] }}
             >
               <span className="note-index">
                 {pad(i + 1)}
