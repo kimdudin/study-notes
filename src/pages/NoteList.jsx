@@ -1,3 +1,4 @@
+
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useNotes } from '../hooks/useNotes'
@@ -5,7 +6,6 @@ import { Select } from '../components/Field'
 import { Loading, ErrorState, EmptyState } from '../components/Status'
 import { CATEGORIES, STATUSES } from '../lib/constants'
 import './NoteList.css'
-
 
 const pad = (n) => String(n).padStart(3, '0')
 
@@ -25,7 +25,6 @@ export default function NoteList() {
 
   return (
     <section className="notes-page">
-
       <div className="notes-heading">
         <span>PERSONAL ARCHIVE / 2026</span>
         <h1>All Notes<span>.</span></h1>
@@ -69,15 +68,13 @@ export default function NoteList() {
         <EmptyState message="조건에 맞는 노트가 없어요" />
       ) : (
         <div className="archive-list">
-          {notes.map((n) => (
+          {notes.map((n, i) => (
             <Link
               key={n.id}
               to={`/notes/${n.id}`}
               className="archive-note"
             >
-              <span className="note-index">
-                {pad(i + 1)}
-              </span>
+              <span className="note-index">{pad(i + 1)}</span>
 
               <div className="note-info">
                 <span className="note-category">{n.category}</span>
@@ -88,7 +85,6 @@ export default function NoteList() {
               </div>
 
               <span className="note-status">{n.status}</span>
-
               <span className="note-arrow">↗</span>
             </Link>
           ))}
@@ -99,7 +95,6 @@ export default function NoteList() {
         <Link to="/">BACK TO HOME ↗</Link>
         <Link to="/notes/new">CREATE NEW NOTE +</Link>
       </div>
-
     </section>
   )
 }
