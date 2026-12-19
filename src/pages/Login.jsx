@@ -37,20 +37,20 @@ export default function Login() {
   }
 
   return (
-    <>
-      <h1>{mode === 'login' ? '로그인' : '회원가입'}</h1>
-      <form onSubmit={submit}>
+    <section className="archive-page login-page">
+      <p className="eyebrow">MEMBER ACCESS</p>
+      <h1>{mode === 'login' ? <>Welcome<br />to Archive.</> : <>Join the<br />Archive.</>}</h1>
+      <p className="page-description">로그인하고 나만의 기록을 관리하세요.</p>
+      <form className="archive-form login-form" onSubmit={submit}>
         {failure && <ErrorState message={failure} />}
         {info && <p className="notice">{info}</p>}
         <Input label="이메일" name="email" type="email" value={form.email} onChange={change} error={errors.email} />
         <Input label="비밀번호" name="password" type="password" value={form.password} onChange={change} error={errors.password} />
-        <Button disabled={busy}>{busy ? '처리 중…' : mode === 'login' ? '로그인' : '가입하기'}</Button>
+        <Button disabled={busy}>{busy ? '처리 중…' : mode === 'login' ? 'LOGIN →' : 'SIGN UP →'}</Button>
       </form>
-      <p>
-        <Button type="button" onClick={() => { setMode(mode === 'login' ? 'signup' : 'login'); setFailure(''); setInfo('') }}>
-          {mode === 'login' ? '처음이신가요? 회원가입' : '계정이 있어요? 로그인'}
-        </Button>
-      </p>
-    </>
+      <button className="mode-switch" type="button" onClick={() => { setMode(mode === 'login' ? 'signup' : 'login'); setFailure(''); setInfo('') }}>
+        {mode === 'login' ? '처음이신가요? 회원가입' : '계정이 있어요? 로그인'}
+      </button>
+    </section>
   )
 }
